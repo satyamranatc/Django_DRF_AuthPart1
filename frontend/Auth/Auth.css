@@ -1,0 +1,90 @@
+/* Basic CSS Boilerplate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+#Main
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 600px;
+    padding: 10px 20px;
+}
+
+
+
+#LoginForm form input
+{
+    padding: 10px 20px;
+    margin: 10px 0px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #fff;
+
+}
+
+
+
+#LoginForm form button
+{
+    padding: 10px 20px;
+    background-color: rgb(255, 0, 85);
+    color: white;
+    border: none;
+    border-radius: 11px;
+
+}
+
+#LoginForm
+{
+    background-color: white;
+    box-shadow: 2px 1px 5px gray;
+    padding: 10px 20px;
+    margin: 20px;
+}
+#RegisterForm
+{
+    background-color: white;
+    box-shadow: 2px 1px 5px gray;
+    padding: 10px 20px;
+    margin: 20px;
+}
+
+
+
+#RegisterForm form input
+{
+    padding: 10px 20px;
+    margin: 10px 0px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #fff;
+
+}
+
+
+
+#RegisterForm form button
+{
+    padding: 10px 20px;
+    background-color: rgb(255, 0, 85);
+    color: white;
+    border: none;
+    border-radius: 11px;
+
+}
+
